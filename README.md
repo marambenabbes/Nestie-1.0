@@ -1,3 +1,4 @@
+HEAD
 # 🌸 Nestie AI — Smart Pregnancy Management Platform
 
 <p align="center">
@@ -246,3 +247,7 @@ ansible-playbook -i inventory.ini playbook.yml --ask-vault-pass
 ## 📄 License
 
 MIT License — Built with 💕 by the Nestie AI Team
+
+# Nestie-1.0
+nestie1.0
+ 2710ffd0bfa9f2048409bb1a4ca5333160551124
